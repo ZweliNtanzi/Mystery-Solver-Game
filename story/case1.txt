@@ -1,0 +1,10 @@
+Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 

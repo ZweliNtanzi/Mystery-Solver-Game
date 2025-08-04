@@ -1,0 +1,176 @@
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact—the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Questioned suspect: Philly
+Alibi: I was cleaning the basement storage area. I didn't see anything suspicious.
+Questioned suspect: Tevin
+Alibi: I was organizing the rare books section all evening. I never left my post.
+Questioned suspect: Scott
+Alibi: I was signing books in the main hall. I had no reason to go near the artifact case.
+Clue discovered: Clue 3: Philly's keyring was discovered on the library floor.
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact—the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Questioned suspect: Philly
+Alibi: I was cleaning the basement storage area. I didn't see anything suspicious.
+Questioned suspect: Scott
+Alibi: I was signing books in the main hall. I had no reason to go near the artifact case.
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact—the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Clue discovered: Clue 3: Philly's keyring was discovered on the library floor.
+Clue discovered: Clue 4: Tevin was seen arguing with Scott earlier that evening.
+Clue discovered: Clue 5: A cleaning cloth with gold dust was found in the janitor's closet.
+Questioned suspect: Tevin
+Alibi: I was organizing the rare books section all evening. I never left my post.
+Questioned suspect: Philly
+Alibi: I was cleaning the basement storage area. I didn't see anything suspicious.
+Questioned suspect: Scott
+Alibi: I was signing books in the main hall. I had no reason to go near the artifact case.
+Accusation made against: Scott
+Accusation correct: false
+Case started: The Golden Quill Mystery
+Difficulty: Easy
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact—the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Questioned suspect: Tevin
+Alibi: I was organizing the rare books section all evening. I never left my post.
+Accusation made against: Tevin
+Accusation correct: false
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Clue discovered: Clue 2: A rare book was found out of place, with a page marked by Scott's autograph.
+Questioned suspect: Tevin
+Alibi: I was organizing the rare books section all evening. I never left my post.
+Questioned suspect: Philly
+Alibi: I was cleaning the basement storage area. I didn't see anything suspicious.
+Questioned suspect: Scott
+Alibi: I was signing books in the main hall. I had no reason to go near the artifact case.
+Accusation made against: Philly
+Accusation correct: true
+Case started: The Golden Quill Mystery
+Difficulty: Medium
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue investigation failed - try again later.
+Accusation made against: Tevin
+Accusation correct: false
+Case started: The Golden Quill Mystery
+Difficulty: Easy
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Questioned suspect: Philly
+Alibi: I was cleaning the basement storage area. I didn't see anything suspicious. I... I mean, I was definitely cleaning. Yes, cleaning.
+Accusation made against: Scott
+Accusation correct: false
+Case started: The Golden Quill Mystery
+Difficulty: Easy
+Story: Crime Scene: The Library
+
+On a stormy night, the town's prized artifact : the Golden Quill—was stolen from the library. Only three people were present at the time: Tevin, Philly, and Scott. Each claims innocence, but their stories don't quite add up. It's up to you, the detective, to solve the case by gathering clues and questioning suspects.
+
+Suspects:
+1. Tevin: The head librarian, known for his attention to detail.
+2. Philly: The janitor, who works late and knows every corner of the library.
+3. Scott: A visiting author, in town for a book signing and seen near the artifact display.
+
+Can you uncover the truth and find the real thief? 
+
+Clue discovered: Clue 1: A muddy footprint was found near the artifact display case.
+Questioned suspect: Tevin
+Alibi: I was organizing the rare books section all evening. I never left my post.
+Accusation made against: Scott
+Accusation correct: false
